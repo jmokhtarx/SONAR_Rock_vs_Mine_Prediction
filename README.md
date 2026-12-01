@@ -115,6 +115,3 @@ The script prints the measured accuracy when it runs. No fixed accuracy result i
 └── README.md
 ```
 
-## License
-
-This project is intended for educational and portfolio purposes.
