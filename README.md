@@ -117,4 +117,4 @@ The script prints the measured accuracy when it runs. No fixed accuracy result i
 
 ## License
 
-This project is intended for educational and portfolio purposes. Add a license file if you plan to distribute or reuse the project under specific terms.
+This project is intended for educational and portfolio purposes.
